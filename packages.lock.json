@@ -44,9 +44,9 @@
       },
       "unityscenerepacker": {
         "type": "Direct",
-        "requested": "[5.1.0, )",
-        "resolved": "5.1.0",
-        "contentHash": "0kXudPELeBtXyiCtPUI/r8HDtKWb0W2V0zoJoe01ltwdynZuCR6OVd/iaH0CcY+awK+h31sIWx79mTJu1q2ljQ=="
+        "requested": "[5.4.2, )",
+        "resolved": "5.4.2",
+        "contentHash": "LGZX+4CEVuR52U9nU5v2NobDljXEfRdBm/3H6dSVU3sdH7Y2xwH2OAgeWiDyGtZOg/FCqgQMzT72f9g9yN+jIg=="
       },
       "BepInEx.BaseLib": {
         "type": "Transitive",
